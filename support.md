@@ -6,8 +6,8 @@ permalink: /support/
 # Passing Thoughts — Support
 
 Passing Thoughts is a private notes app: speak, type or scan a thought, and it is saved,
-titled, and found again when you ask, with its AI running on your iPhone. New here? Read the
-[user guide](/guide/) and the [Siri phrases](/siri/).
+titled, and found again when you ask, with its AI running on your iPhone. New here? Read
+[How to use Passing Thoughts](/how-to/).
 
 **Contact: info@passingthoughtsapp.com** — include the app version from
 Settings (the line at the bottom) if you can.
@@ -17,6 +17,8 @@ Settings (the line at the bottom) if you can.
 - iOS 26 or later.
 - AI features (titles, review of open items, Ask) require Apple Intelligence. Capture,
   transcription, scanning, and search work without it.
+- The Apple Watch app (version 1.5 and later) needs watchOS 26 or later and an iPhone with
+  Passing Thoughts installed.
 - Live Scan needs an iPhone that supports the live text scanner; on others the tile is
   hidden and Photo Scan still works.
 
@@ -29,9 +31,25 @@ read my notes" on, Siri can read your notes to answer you, and may use Apple's P
 Compute to do it. It is off by default. See the [privacy policy](/privacy-policy/) and
 Settings → About Privacy.
 
+**Siri says "I can't help you with that".**
+Siri changed with iOS 27.2: it no longer recognises the old set phrases, and it can't start a
+recording. Put the app's name and your whole thought in one sentence: *"Add a thought in
+Passing Thoughts that I need to call the dentist on Friday."* The full explanation, with a
+checklist, is in [How to use Siri](/how-to/#use-siri).
+
+**Siri asked me what to add, I answered, and nothing was saved.**
+On iOS 27.2, Siri doesn't pass on an answer you speak to its follow-up question. Say the whole
+thought in one sentence, or type your answer. See [How to use Siri](/how-to/#if-siri-asks-you-a-question-back).
+
 **Siri sent my thought to Apple Notes.**
-Say "thought", not "note": *"Add a thought to Passing Thoughts."* Siri gives "add a note" to
-Apple Notes even with our name in the sentence. All phrases: [Siri](/siri/).
+Say "thought", not "note". Siri gives "add a note" to Apple Notes even with our name in the
+sentence. All the details: [How to use Siri](/how-to/#use-siri).
+
+**My Apple Watch recording hasn't shown up on my iPhone.**
+Look at the line under the Watch's button. **Waiting for iPhone** means your iPhone is out of
+reach; the recording is sent by itself once it's nearby. **Sent to iPhone** means your iPhone
+has it: if you had closed Passing Thoughts on your iPhone, the note appears when you next open
+the app. A recording with no speech in it doesn't make a note.
 
 **Siri opened the app instead of answering.**
 "Siri can read my notes" is off, so the app shows the answer itself. Turn it on in

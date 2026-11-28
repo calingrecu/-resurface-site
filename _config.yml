@@ -1,3 +1,5 @@
 title: Passing Thoughts
 description: Your second brain on iPhone. Speak, type or scan a thought; ask for it back later. On-device AI, no account.
 theme: jekyll-theme-primer
+plugins:
+  - jekyll-redirect-from

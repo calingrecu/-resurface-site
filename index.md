@@ -20,8 +20,8 @@ tracking.
 - **Type.** A blank note, nothing else in the way.
 - **Scan.** *Live Scan* reads text through the camera: a receipt, a label, a page of a book.
   *Photo Scan* reads the text in a photo you already have. No photo is saved.
-- **Tell Siri.** Say *"Add a thought to Passing Thoughts"*, and Siri asks what the thought
-  is and saves it, even on a locked iPhone. [More about Siri](/siri/)
+- **Tell Siri.** Say your thought in one sentence: *"Add a thought in Passing Thoughts that I
+  need to call the dentist on Friday."* [How to use Siri](/how-to/#use-siri)
 
 Every note gets a title, so you can find it at a glance.
 
@@ -49,7 +49,7 @@ are set aside in **Parked**, never deleted.
 - No account, no server, no analytics, no tracking. The app makes no network connections.
 - Siri reads your notes only if you turn on *"Siri can read my notes"*.
 
-[User guide](/guide/) · [Siri](/siri/) · [Support](/support/) ·
+[How to use Passing Thoughts](/how-to/) · [Support](/support/) ·
 [Privacy policy](/privacy-policy/)
 
 Requires iOS 26 or later. AI features need Apple Intelligence and work on English notes;
