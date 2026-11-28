@@ -1,3 +1,4 @@
-<!-- Smart App Banner: Safari on iPhone offers Open/Get for the app -->
+{% unless page.no_app_banner %}<!-- Smart App Banner: Safari on iPhone offers Open/Get for the app -->
 <meta name="apple-itunes-app" content="app-id=6793355936">
-<meta name="color-scheme" content="light dark">
+{% else %}<meta name="robots" content="noindex">
+{% endunless %}<meta name="color-scheme" content="light dark">
