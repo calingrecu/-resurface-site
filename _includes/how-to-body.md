@@ -38,7 +38,7 @@ appear.
 
 ### Type
 
-Tap **Type**, write your thought and tap **Save**. What you type is kept exactly as you wrote it.
+Tap **Type**, write your note and tap **Save**. What you type is kept exactly as you wrote it.
 The first line is used as the title until the app comes up with a better one.
 
 ### Live Scan
@@ -142,39 +142,39 @@ you want it to do**.
 There's one limit. Siri can only do the things an app has told it the app can do. For Passing
 Thoughts, that's three things:
 
-1. **Add a new thought** (a written note, made from what you say).
+1. **Add a new note** (written down from what you say).
 2. **Search your notes.**
 3. **Open the app.**
 
 Everything below is about doing those three things well.
 
-#### Adding a thought: the recipe
+#### Adding a note: the recipe
 
 A sentence that works has three parts:
 
-| What you want | Which app | Your thought |
+| What you want | Which app | Your note |
 |---|---|---|
-| *"Add a thought…"* | *"…in Passing Thoughts…"* | *"…that I need to call the dentist on Friday."* |
+| *"Add a note…"* | *"…to Passing Thoughts…"* | *"…that I need to call the dentist on Friday."* |
 
 All together, in one breath:
 
-> *"Add a thought in Passing Thoughts that I need to call the dentist on Friday."*
+> *"Add a note to Passing Thoughts that I need to call the dentist on Friday."*
 
-Siri answers **"Added a note in Passing Thoughts"** and shows a small card with your words. In the
-app, the note says *"I need to call the dentist on Friday."* The app gives it a title of its own,
-even if Siri's card shows a different one.
+Siri answers that it has added the note to Passing Thoughts, and shows a small card with your
+words. In the app, the note says *"I need to call the dentist on Friday."* The app gives it a title
+of its own, even if Siri's card shows a different one.
 
 More examples that follow the same recipe:
 
-- *"Add a thought in Passing Thoughts that the plumber is coming Tuesday at 10."*
-- *"Add an idea in Passing Thoughts that tomorrow is a long day at work."*
-- *"Add a thought in Passing Thoughts that Sam's birthday present should be a book about
-  birds."*
+- *"Add a note to Passing Thoughts that the plumber is coming Tuesday at 10."*
+- *"Add a thought in Passing Thoughts that tomorrow is a long day at work."*
+- *"Add a note to Passing Thoughts that Sam's birthday present should be a book about birds."*
 
-Because Siri goes by meaning, other wordings often work too. If a wording of yours doesn't work,
-go back to *"Add a thought in Passing Thoughts that…"*. We've tested that one.
+Because Siri goes by meaning, other wordings often work too: "note", "thought" and "idea" all
+work, as long as **"Passing Thoughts"** is in the sentence. If a wording of yours doesn't work, go
+back to *"Add a note to Passing Thoughts that…"*. We've tested it.
 
-The word **"that"** isn't magic, but it helps Siri see where the instruction ends and your thought
+The word **"that"** isn't magic, but it helps Siri see where the instruction ends and your note
 begins.
 
 #### If Siri asks you a question back
@@ -217,7 +217,7 @@ Go through these in order:
 
 1. **Did you say "Passing Thoughts"?** Without the app's name, Siri doesn't know which app you
    mean.
-2. **Was the whole thought in one sentence?** See the recipe above.
+2. **Was the whole note in one sentence?** See the recipe above.
 3. **Was it one of the three things** Siri can do with the app (add, search, open)? Asking Siri to
    record, or one of the old set phrases, gets this answer on iOS 27.2.
 4. **Is Passing Thoughts on Siri's list of excluded apps?** iOS 27.2 added a list of apps Siri
@@ -244,8 +244,8 @@ includes the app's name.
 | *"Search Passing Thoughts"* | The app opens on Search. |
 | *"Open Parked in Passing Thoughts"* | The app opens on that screen. You can also say Home, Ask or Search. |
 
-Say **"thought"**, not "note". When you say "add a note", Siri sends it to Apple's Notes app,
-even if you also say "Passing Thoughts".
+On these versions, say **"thought"**, not "note". There, "add a note" goes to Apple's Notes app,
+even if you also say "Passing Thoughts". (From iOS 27.2, "note" works fine, see above.)
 
 ### Siri on your Apple Watch
 
@@ -257,7 +257,7 @@ opens already recording.
 
 You'll find it in the app's **Settings**, under **Siri**. It's off until you turn it on.
 
-- **When it's off**, Siri can still save new thoughts, search and open the app, but it can't read
+- **When it's off**, Siri can still save new notes, search and open the app, but it can't read
   what's in your notes. If you ask Siri a question about them, it opens the app to show you the
   answer there instead.
 - **When it's on**, Siri can answer questions about your notes by itself, and your notes show up
@@ -266,7 +266,7 @@ You'll find it in the app's **Settings**, under **Siri**. It's off until you tur
 
 Turning the switch off takes your notes out of Siri and iPhone search again.
 
-Saving a new thought never needs this switch. Siri hands your words to the app, and the app saves
+Saving a new note never needs this switch. Siri hands your words to the app, and the app saves
 them on your iPhone.
 
 ### The Action Button and the Shortcuts app

@@ -42,9 +42,10 @@ checklist, is in [How to use Siri](/how-to/#use-siri).
 On iOS 27.2, Siri doesn't pass on an answer you speak to its follow-up question. Say the whole
 thought in one sentence, or type your answer. See [How to use Siri](/how-to/#if-siri-asks-you-a-question-back).
 
-**Siri sent my thought to Apple Notes.**
-Say "thought", not "note". Siri gives "add a note" to Apple Notes even with our name in the
-sentence. All the details: [How to use Siri](/how-to/#use-siri).
+**Siri sent my note to Apple Notes.**
+On iOS 26, 27.0 and 27.1, say "thought", not "note": *"Add a thought to Passing Thoughts."* There,
+Siri gives "add a note" to Apple Notes even with our name in the sentence. From iOS 27.2, *"Add a
+note to Passing Thoughts that…"* works. All the details: [How to use Siri](/how-to/#use-siri).
 
 **My Apple Watch recording hasn't shown up on my iPhone.**
 Look at the line under the Watch's button. **Waiting for iPhone** means your iPhone is out of
