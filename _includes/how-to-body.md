@@ -90,7 +90,9 @@ The first time, your Watch asks if Passing Thoughts can use its microphone. Tap 
 **Even quicker ways to start.**
 
 - **Add it to your watch face.** Passing Thoughts has a watch face item (Apple calls these
-  complications) labelled **New voice note**. Tapping it opens the app already recording.
+  complications) labelled **New voice note**. Tapping it opens the app, ready to go: tap the
+  microphone to start. It doesn't start recording by itself, so an accidental touch on your
+  watch face won't record anything.
 - **Ask Siri on your Watch.** Say *"Record a thought in Passing Thoughts."* The app opens
   already recording. The first time, your Watch asks you to allow this. Tap to allow it.
 
