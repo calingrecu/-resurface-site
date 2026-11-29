@@ -71,7 +71,9 @@ and save. Your picture isn't changed, and the app doesn't keep a copy.
 Since version 1.5, Passing Thoughts has a small Apple Watch app. It does one thing: it records a thought and sends
 it to your iPhone, where it becomes a note.
 
-**Getting it.** The Watch app comes with the iPhone app. If you don't see it on your Watch, open
+**Getting it.** The Watch app works on Apple Watch Series 6 or later, Apple Watch SE (2nd
+generation) or later, and any Apple Watch Ultra, with watchOS 26 or later. It comes with the
+iPhone app. If you don't see it on your Watch, open
 the **Watch** app on your iPhone, find Passing Thoughts in the list of apps, and tap **Install**.
 
 **Recording.**

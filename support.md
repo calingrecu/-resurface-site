@@ -17,8 +17,9 @@ Settings (the line at the bottom) if you can.
 - iOS 26 or later.
 - AI features (titles, review of open items, Ask) require Apple Intelligence. Capture,
   transcription, scanning, and search work without it.
-- The Apple Watch app (version 1.5 and later) needs watchOS 26 or later and an iPhone with
-  Passing Thoughts installed.
+- The Apple Watch app (version 1.5 and later) needs watchOS 26 or later: Apple Watch Series 6 or
+  later, Apple Watch SE (2nd generation) or later, or any Apple Watch Ultra, paired with an iPhone
+  that has Passing Thoughts installed.
 - Live Scan needs an iPhone that supports the live text scanner; on others the tile is
   hidden and Photo Scan still works.
 
