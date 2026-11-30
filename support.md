@@ -33,19 +33,27 @@ Compute to do it. It is off by default. See the [privacy policy](/privacy-policy
 Settings → About Privacy.
 
 **Siri says "I can't help you with that".**
-Siri changed with iOS 27.2: it no longer recognises the old set phrases, and it can't start a
-recording. Put the app's name and your whole thought in one sentence: *"Add a thought in
-Passing Thoughts that I need to call the dentist on Friday."* The full explanation, with a
-checklist, is in [How to use Siri](/how-to/#use-siri).
+Since iOS 27.2, put the app's name and your whole note in one sentence: *"Add a note to Passing
+Thoughts that I need to call the dentist on Friday."* The app's set phrases, like *"Record a
+thought in Passing Thoughts,"* need to be turned on once: open the app, say that phrase, and tap
+**Turn On** when Siri asks. The full explanation, with a checklist, is in
+[How to use Siri](/how-to/#use-siri).
 
 **Siri asked me what to add, I answered, and nothing was saved.**
 On iOS 27.2, Siri doesn't pass on an answer you speak to its follow-up question. Say the whole
-thought in one sentence, or type your answer. See [How to use Siri](/how-to/#if-siri-asks-you-a-question-back).
+note in one sentence. See [How to use Siri](/how-to/#always-say-it-in-one-sentence).
 
 **Siri sent my note to Apple Notes.**
-On iOS 26, 27.0 and 27.1, say "thought", not "note": *"Add a thought to Passing Thoughts."* There,
-Siri gives "add a note" to Apple Notes even with our name in the sentence. From iOS 27.2, *"Add a
-note to Passing Thoughts that…"* works. All the details: [How to use Siri](/how-to/#use-siri).
+From iOS 27.2, keep your note in the same sentence: *"Add a note to Passing Thoughts that…"*. If
+you say only *"Add a note to Passing Thoughts"*, Siri makes a note called "Passing Thoughts" in
+Apple's Notes app, and may keep adding to it afterwards. Delete or rename that note in Apple's
+Notes app, and Siri finds our app again. On iOS 26, 27.0 and 27.1, say "thought", not "note":
+*"Add a thought to Passing Thoughts."* All the details: [How to use Siri](/how-to/#use-siri).
+
+**Siri on my Apple Watch says "I can't help you with that".**
+Since watchOS 27.2.1, the Watch's *"Record a thought in Passing Thoughts"* doesn't work. Say
+*"Open Passing Thoughts"* and tap the microphone, or use the **New voice note** shortcut on your
+watch face.
 
 **My Apple Watch recording hasn't shown up on my iPhone.**
 Look at the line under the Watch's button. **Waiting for iPhone** means your iPhone is out of

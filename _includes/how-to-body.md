@@ -96,8 +96,8 @@ The first time, your Watch asks if Passing Thoughts can use its microphone. Tap 
   under **Complications**, the old watchmaking name for anything a watch shows besides the time.
   Tapping it opens the app, ready to go: tap the microphone to start. It doesn't start recording by itself, so an accidental touch on your
   watch face won't record anything.
-- **Ask Siri on your Watch.** Say *"Record a thought in Passing Thoughts."* The app opens
-  already recording. The first time, your Watch asks you to allow this. Tap to allow it.
+- **Ask Siri on your Watch.** Hold the Digital Crown and say *"Open Passing Thoughts,"* then tap
+  the microphone.
 
 **What happens next.** Your iPhone turns the recording into a note, with a title, just as if
 you'd recorded it on the iPhone. The Watch doesn't keep anything once your iPhone has it.
@@ -135,18 +135,17 @@ First, find out which version your iPhone has. Open **Settings**, then **General
 Before iOS 27.2, Siri only recognised a short list of exact phrases that each app gave it. If you
 said the phrase word for word, it worked. If you said it a little differently, it didn't.
 
-Since iOS 27.2, Siri works the other way round. There's no list of phrases to learn. You talk
-normally, and Siri works out two things from your sentence: **which app** you mean, and **what
-you want it to do**.
-
-There's one limit. Siri can only do the things an app has told it the app can do. For Passing
-Thoughts, that's three things:
+Since iOS 27.2, Siri also understands ordinary sentences. You talk normally, and Siri works out
+two things from what you say: **which app** you mean, and **what you want it to do**. For Passing
+Thoughts, Siri understands three things this way:
 
 1. **Add a new note** (written down from what you say).
 2. **Search your notes.**
 3. **Open the app.**
 
-Everything below is about doing those three things well.
+The app's set phrases, like *"Record a thought in Passing Thoughts,"* still work too, but only
+after you turn them on once. That takes a few seconds, and it's explained
+[below](#turn-on-the-set-phrases-once).
 
 #### Adding a note: the recipe
 
@@ -160,9 +159,9 @@ All together, in one breath:
 
 > *"Add a note to Passing Thoughts that I need to call the dentist on Friday."*
 
-Siri answers that it has added the note to Passing Thoughts, and shows a small card with your
-words. In the app, the note says *"I need to call the dentist on Friday."* The app gives it a title
-of its own, even if Siri's card shows a different one.
+Siri answers that it has created the note, and shows a small card with your words. In the app, the
+note says *"I need to call the dentist on Friday."* The app gives it a title of its own, even if
+Siri's card shows a different one. This works even when your iPhone is locked.
 
 More examples that follow the same recipe:
 
@@ -177,17 +176,22 @@ back to *"Add a note to Passing Thoughts that…"*. We've tested it.
 The word **"that"** isn't magic, but it helps Siri see where the instruction ends and your note
 begins.
 
-#### If Siri asks you a question back
+#### Always say it in one sentence
 
-Sometimes you'll only say the first part, *"Add a thought in Passing Thoughts,"* and Siri will ask
-*"What would you like to add to Passing Thoughts?"*
+This is the one rule worth remembering. **Put your note in the same sentence as the request.**
+If you stop after the first part, two things can go wrong:
 
-Right now, **if you answer that question out loud, Siri doesn't pass your answer on, and nothing
-is saved.** You won't get an error, either. Siri stops there. This is Siri's behaviour, not
-something the app can fix.
+- **Siri asks you a question back, but doesn't hear your answer.** Say *"Add a thought to Passing
+  Thoughts"* and stop, and Siri asks *"What's the thought?"* Right now, when you answer out loud,
+  Siri doesn't pass your answer on, and nothing is saved. This is Siri's behaviour, not something
+  the app can fix.
+- **Your note ends up in Apple's Notes app.** Say only *"Add a note to Passing Thoughts"* and Siri
+  takes it as a request for Apple's Notes app: it makes a note there called "Passing Thoughts".
 
-So when that happens, start again and say the whole thing in one sentence. Or type your answer
-instead of saying it: typed answers do get through.
+That second one has a catch. Once Apple's Notes app has a note called "Passing Thoughts", Siri may
+keep adding to that note instead of sending your words to our app. If Siri ever says *"Added to
+your note"* and the note isn't in Passing Thoughts, open Apple's Notes app and delete or rename the
+note called "Passing Thoughts". After that, Siri finds our app again.
 
 #### Searching your notes
 
@@ -195,21 +199,50 @@ Say what to look for in the same sentence:
 
 > *"Search Passing Thoughts for dentist."*
 
-The app opens on Search with **dentist** already typed in, and shows the notes that match.
+What happens next depends on the [Siri can read my notes](#the-siri-can-read-my-notes-switch)
+switch. When it's off, Passing Thoughts opens on Search, with a line explaining that Siri can't read
+your notes yet. When it's on, Siri answers by itself, for example *"I found a note titled 'Call the
+dentist'"*, and shows you the note.
 
-Saying only *"Search Passing Thoughts"*, without any words to look for, doesn't work on iOS 27.2.
+#### Asking Siri about your notes
+
+With the [Siri can read my notes](#the-siri-can-read-my-notes-switch) switch on, you can ask a
+question about your notes, again with the app's name in it:
+
+> *"When do I need to call the dentist, in Passing Thoughts?"*
+
+Siri answers from your note: *"According to your note in Passing Thoughts, you need to call the
+dentist on Friday."* With the switch off, Siri can't read your notes, so it can't answer. Open the
+app and use [Ask](#find-your-notes-again) instead.
 
 #### Opening the app
 
 > *"Open Passing Thoughts."*
 
-#### What Siri can't do on iOS 27.2
+#### Turn on the set phrases once
 
-- **Start a voice recording.** Apple doesn't give apps a way to start a recording from a Siri
-  request. To record, tap **Speak** in the app, use the [Action Button](#the-action-button-and-the-shortcuts-app),
-  or use your [Apple Watch](#record-from-your-apple-watch).
-- **Answer the old set questions,** like *"What's on this week in Passing Thoughts?"* To ask about
-  your notes, open the app and use [Ask](#find-your-notes-again).
+The app's set phrases need your OK once on iOS 27.2. Here's how:
+
+1. Open Passing Thoughts, so it's on your screen. (In our tests, Siri only offered this while the
+   app was open.)
+2. Say *"Record a thought in Passing Thoughts."*
+3. Siri asks *"Turn on 'Passing Thoughts' shortcuts with Siri?"* Tap **Turn On**.
+
+The app starts recording, so you can stop it there, or keep going and say your note. You only do
+this once. From then on, these work from anywhere, even when the app isn't open:
+
+| Say | What happens |
+|---|---|
+| *"Record a thought in Passing Thoughts"* | The app opens and starts recording, the same as tapping Speak. |
+| *"What's on next week in Passing Thoughts?"* | You get the notes dated next week. You can also say today, tomorrow, this week, this weekend or next month. |
+| *"Search Passing Thoughts"* | The app opens on Search. |
+
+For *"What's on next week…"*, Siri reads the notes out loud when the
+[Siri can read my notes](#the-siri-can-read-my-notes-switch) switch is on. When it's off, the app
+opens and shows them to you.
+
+A small thing about weeks: the app's weeks run Monday to Sunday. So if you ask on a Sunday what's
+on "this week", you only get that Sunday. Ask about "next week" instead.
 
 #### If Siri says "I can't help you with that"
 
@@ -217,17 +250,18 @@ Go through these in order:
 
 1. **Did you say "Passing Thoughts"?** Without the app's name, Siri doesn't know which app you
    mean.
-2. **Was the whole note in one sentence?** See the recipe above.
-3. **Was it one of the three things** Siri can do with the app (add, search, open)? Asking Siri to
-   record, or one of the old set phrases, gets this answer on iOS 27.2.
+2. **Was the whole note in one sentence?** See [the rule above](#always-say-it-in-one-sentence).
+3. **Was it one of the set phrases?** Then [turn them on once](#turn-on-the-set-phrases-once).
 4. **Is Passing Thoughts on Siri's list of excluded apps?** iOS 27.2 added a list of apps Siri
    won't use, in your iPhone's Siri settings. Make sure Passing Thoughts isn't on it.
 
 #### Typing to Siri
 
-If you'd rather type than talk, for example on a train or in a meeting, you can type to Siri.
-Everything above works the same way when typed. Typing also gets around the "question back"
-problem, because typed answers are passed on.
+If you'd rather type than talk, for example on a train or in a meeting, you can type to Siri. Turn
+it on once: open **Settings**, then **Accessibility**, then **Siri**, and turn on **Type to Siri**.
+From then on, pressing and holding the side button opens a box where you type instead of talk.
+
+Everything above works the same way when typed, including the one-sentence rule.
 
 ### Siri on earlier versions
 
@@ -245,13 +279,16 @@ includes the app's name.
 | *"Open Parked in Passing Thoughts"* | The app opens on that screen. You can also say Home, Ask or Search. |
 
 On these versions, say **"thought"**, not "note". There, "add a note" goes to Apple's Notes app,
-even if you also say "Passing Thoughts". (From iOS 27.2, "note" works fine, see above.)
+even if you also say "Passing Thoughts". (From iOS 27.2, "note" works, as long as your note is
+in the same sentence, see above.)
 
 ### Siri on your Apple Watch
 
-Siri on the Watch still uses set phrases, and they work on the current watchOS. Say *"Record a
-thought in Passing Thoughts"* (or *"Start recording in Passing Thoughts"*) and the Watch app
-opens already recording.
+On the Watch, ask Siri to *"Open Passing Thoughts,"* then tap the microphone. The Watch's own
+phrase for starting a recording, *"Record a thought in Passing Thoughts,"* stopped working with
+watchOS 27.2.1: Siri answers *"I can't help you with that."* We're watching for a watchOS update
+that fixes it. Until then, the quickest way to start on the Watch is the
+[New voice note shortcut on your watch face](#record-from-your-apple-watch).
 
 ### The "Siri can read my notes" switch
 
@@ -261,7 +298,8 @@ You'll find it in the app's **Settings**, under **Siri**. It's off until you tur
   what's in your notes. If you ask Siri a question about them, it opens the app to show you the
   answer there instead.
 - **When it's on**, Siri can answer questions about your notes by itself, and your notes show up
-  when you search your iPhone. To answer, Siri may use Apple's Private Cloud Compute, which Apple
+  when you search your iPhone. Search for a note's title, like
+  *"Call the dentist"*: a single common word, like *"dentist"*, may only show other apps' results. To answer, Siri may use Apple's Private Cloud Compute, which Apple
   says doesn't store your information.
 
 Turning the switch off takes your notes out of Siri and iPhone search again.
@@ -271,8 +309,8 @@ them on your iPhone.
 
 ### The Action Button and the Shortcuts app
 
-If your iPhone has an Action Button, you can make it start a recording, which is the quickest way
-to record now that Siri can't. In your iPhone's **Settings**, open **Action Button**, choose
+If your iPhone has an Action Button (the small button above the volume buttons), you can make it
+start a recording, the quickest way to record of all. In your iPhone's **Settings**, open **Action Button**, choose
 **Shortcut**, and pick **Record a Thought** from Passing Thoughts. From then on, a press of the
 button opens the app recording.
 
