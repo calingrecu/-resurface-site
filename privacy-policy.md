@@ -4,10 +4,10 @@ permalink: /privacy-policy/
 ---
 # Passing Thoughts — Privacy Policy
 
-**Effective date: 2026-11-08** (the previous version was dated 2026-07-26)
+**Effective date: 2026-12-10** (the previous version was dated 2026-11-08)
 
-Passing Thoughts is a notes app for iPhone: you speak, type or scan a thought, and it is
-saved, organized and found again. This policy is short because the honest answer is short:
+Passing Thoughts is a notes app for iPhone, with an Apple Watch app for recording: you speak,
+type or scan a thought, and it is saved, organized and found again. This policy is short because the honest answer is short:
 **Passing Thoughts does not collect any data, and the app itself sends nothing anywhere.**
 The one exception is yours to make: if you turn on "Siri can read my notes", Apple's Siri can
 read your notes to answer you, as described below.
@@ -19,6 +19,10 @@ tracking, and no third-party software components. The app makes no network
 connections. Nothing you record, type, scan, or do in the app is ever sent to us or
 to anyone else.
 
+The app can show our how-to guide, if you ask for it, in Apple's Safari view inside the app.
+Safari loads that page from our website the way it loads any web page; the app itself sends
+nothing, and the page carries no tracking or analytics.
+
 ## Where your data lives
 
 - **Your notes** (transcripts, typed and scanned text, titles, tags, and the app's
@@ -28,7 +32,10 @@ to anyone else.
   after transcription" in Settings, in which case recordings stay on your
   device until you delete them, delete their notes, or turn the setting back
   off (which offers to delete the retained recordings right then). Audio is
-  never transmitted anywhere.
+  never sent off your own devices.
+- **Recordings made on Apple Watch** go straight from your Watch to your iPhone over Apple's
+  own Watch-to-iPhone connection, and are deleted from the Watch as soon as your iPhone has
+  them. On your iPhone they are handled like any other recording. The Watch keeps no notes.
 - **Transcription** uses Apple's on-device speech recognition. Your audio does
   not leave the device for transcription.
 - **Scanning text** happens on your device. Live Scan reads one camera frame in memory
@@ -61,7 +68,7 @@ Passing Thoughts works with Siri, Shortcuts and the Action Button.
 
 ## Permissions the app asks for
 
-- **Microphone** — to record your voice notes.
+- **Microphone** — to record your voice notes, on your iPhone and, if you use it, on your Apple Watch.
 - **Speech recognition** — to transcribe them, on-device.
 - **Camera** (optional) — only while you use Live Scan to read text into a note. No photo
   is saved. Photo Scan uses the system photo picker and asks for no Photos permission: the
@@ -72,12 +79,6 @@ Passing Thoughts works with Siri, Shortcuts and the Action Button.
   content is composed on-device.
 
 Denying any permission simply disables that feature; nothing else changes.
-
-## Diagnostics
-
-Passing Thoughts can produce a diagnostic export to help troubleshoot a problem. It
-is created only when you ask for it, and it goes only where you choose to send
-it via the iOS share sheet. Nothing is ever sent automatically.
 
 ## Deleting your data
 
