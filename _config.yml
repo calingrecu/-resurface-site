@@ -3,3 +3,14 @@ description: Your second brain on iPhone. Speak, type or scan a thought; ask for
 theme: jekyll-theme-primer
 plugins:
   - jekyll-redirect-from
+# The picture shown when someone shares a link to any page (made by the app repo's
+# tools/release/site_preview.swift).
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/link-preview.png
+        width: 1200
+        height: 630
+        alt: "Passing Thoughts. Say it when you think of it. Ask for it when you need it."
