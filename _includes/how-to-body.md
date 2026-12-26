@@ -12,8 +12,9 @@ This page walks you through it, one part at a time.
 2. [Record from your Apple Watch](#record-from-your-apple-watch)
 3. [Use Siri](#use-siri)
 4. [How the AI helps](#how-the-ai-helps)
-5. [Find your notes again](#find-your-notes-again)
-6. [Good to know](#good-to-know)
+5. [Put old notes aside](#put-old-notes-aside)
+6. [Find your notes again](#find-your-notes-again)
+7. [Good to know](#good-to-know)
 
 ---
 
@@ -343,23 +344,41 @@ you can make notes, scan text and search.
     you.
 - **Reminds you about decisions.** If you turn on **Notify me before a decision is due** in
   Settings, the app sends you a notification the evening before a decision in your notes is due.
-- **Moves notes whose moment has passed** (last month's appointment, an errand you've already
-  run) to **Recall → Parked**, with a short explanation. Nothing is deleted. Tap **Unpark** to
-  bring a note back, or park one yourself from its **•••** menu.
 - **Answers your questions** with your own notes. More on that below.
 
-**When it works.** The AI looks over your notes when you open the app and after you save or change
-a note. While it's working, a small **Reviewing your notes…** banner appears at the top. It can
-take from a few seconds to about a minute, and you can keep using the app in the meantime.
+**When it works.** The AI reads each note once, and again if you change its text. It takes a few
+seconds a note, and you can keep using the app in the meantime. While it's working, you'll see
+**Reviewing your notes…** on the screen.
 
 **You're in charge.** To turn every AI feature off at once, go to **Settings** and switch off
 **AI features**. Making notes, scanning and searching keep working.
 
 ---
 
+## Put old notes aside
+
+When you're done with a note but don't want to delete it, you can **park** it. It leaves the Home
+screen and waits in **Recall → Parked**. You can still search for it and ask about it. To bring it
+back, tap **Unpark**.
+
+**Notes with dates that have passed.** When a note was about a day that is now over, like last
+week's dentist appointment, **Needs Review** asks you about it. Tap the card to see these notes.
+For each one, choose **Park** to put it aside, or **Keep** to leave it where it is. If you do
+nothing, the note stays where it is.
+
+**One note.** Tap its **•••** menu and choose **Park**.
+
+**Several notes at once.** Tap **Select** on Home, in Search or in Parked. Tick the notes you want,
+then tap **Park** or **Delete** at the bottom. Deleting can't be undone, so the app asks you first.
+
+Before version 1.6, the app parked some notes by itself. It no longer does: you decide. Notes it
+parked earlier stay in Parked until you unpark them or change their text.
+
+---
+
 ## Find your notes again
 
-Tap **Recall** at the bottom of the screen.
+Tap **Recall** at the bottom of the screen, or swipe left on Home. Swipe right to go back.
 
 **Ask.** Type a question in your own words and tap Return. For example:
 
@@ -371,17 +390,25 @@ Ask only shows you what's in your notes. It never makes up an answer. If no note
 question, it tells you so. Your last five questions are listed under the box, so you can ask one
 again with a tap.
 
-**Search** finds notes by their words as you type. To include parked notes, turn on **Include
-Inactive Notes**.
+Ask checks your notes one at a time, starting with the best matches, and shows each note that
+answers as it finds it. If nothing fits, it goes through all your notes before it tells you so. With a lot of
+notes, that can take a few minutes. To stop it, tap **Checking your notes…**. What it has found
+stays on the screen.
 
-**Parked** lists the notes the app has put aside, and why.
+Ask looks through your parked notes too. To leave them out, turn off **Include Parked Notes** under
+the box. You'll see this switch once you have a parked note.
+
+**Search** finds notes by their words as you type. To include parked notes, turn on **Include
+Parked Notes**.
+
+**Parked** lists the notes that have been put aside.
 
 ---
 
 ## Good to know
 
 - **The AI can get things wrong.** It might miss a task, or flag something that isn't one. That's
-  what **Done**, **Keep open** and **Unpark** are for.
+  what **Done** and **Keep open** are for.
 - **Other languages and very long notes.** They're saved and you can search them, but the AI
   skips them. A small label on the note tells you so.
 - **Siri and "I can't help you with that".** See the

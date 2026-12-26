@@ -40,8 +40,8 @@ Or ask Siri: *"What's on this week in Passing Thoughts?"*
 
 Open tasks and pending decisions come back to you in **Needs Review**, each with a short
 reason: *"You still need to fix the gap in the backyard fence before the home visit on
-November 14."* Mark it done, keep it open, or set a reminder. Notes whose moment has passed
-are set aside in **Parked**, never deleted.
+November 14."* Mark it done, keep it open, or set a reminder. When a note's date has passed,
+the app asks if you want to put it aside in **Parked**. It never deletes a note by itself.
 
 ## Private by design
 
