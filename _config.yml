@@ -3,6 +3,8 @@ description: Your second brain on iPhone. Speak, type or scan a thought; ask for
 theme: jekyll-theme-primer
 plugins:
   - jekyll-redirect-from
+  # Writes /sitemap.xml, and a robots.txt that points to it, so search engines find every page.
+  - jekyll-sitemap
 # The picture shown when someone shares a link to any page (made by the app repo's
 # tools/release/site_preview.swift).
 defaults:
@@ -14,3 +16,8 @@ defaults:
         width: 1200
         height: 630
         alt: "Passing Thoughts. Say it when you think of it. Ask for it when you need it."
+  # About this repository, not a page for readers: left out of the sitemap.
+  - scope:
+      path: README.md
+    values:
+      sitemap: false
