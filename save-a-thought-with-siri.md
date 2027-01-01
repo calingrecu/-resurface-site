@@ -1,64 +1,87 @@
 ---
 title: How to save a thought with Siri and ask for it later
-description: Tell Siri a thought in one sentence, keep it as a note on your iPhone, and ask for it back later. The exact words to say, and what to do when it doesn't work.
+description: Your hands are full and you just remembered something. Here's how to tell Siri, have it written down for you, and ask for it back when you need it.
 permalink: /save-a-thought-with-siri/
 ---
 
 # How to save a thought with Siri and ask for it later
 
-You're cooking, or carrying the shopping, and you remember something. You can tell Siri, and have
-it written down without opening an app.
+You're in the kitchen, your hands are covered in flour, and you suddenly remember that you have to
+call the dentist. You tell yourself you'll remember it later. And then, of course, you don't.
 
-With [Passing Thoughts](/) on an iPhone with iOS 27.2 or later, say:
+It happens to all of us. The good news is that you can say it out loud, right there, and your
+iPhone will write it down for you. You don't have to wash your hands or pick up the phone.
+
+## What to say
+
+You'll need our app, [Passing Thoughts](/), on your iPhone. Once it's there, say "Siri" or "Hey
+Siri", the way you normally do, and then:
 
 > *"Add a note to Passing Thoughts that I need to call the dentist on Friday."*
 
-Your words are saved as a note on your iPhone. This works even when it's locked.
+That's all there is to it. Siri writes it down, and the note is waiting for you in the app whenever
+you want it. It works even if your iPhone is locked.
 
-## The one thing to remember
-
-Say the whole thought in the same sentence. If you stop after *"Add a note to Passing Thoughts,"*
-Siri may ask a question and miss your answer, or put the note in Apple's Notes app instead.
-
-A few more examples:
+You can do the same with anything else you don't want to forget:
 
 - *"Add a note to Passing Thoughts that the plumber is coming Tuesday at 10."*
-- *"Add a note to Passing Thoughts that Sam's birthday present should be a book about birds."*
+- *"Add a note to Passing Thoughts that Sam would love a book about birds for his birthday."*
+- *"Add a note to Passing Thoughts that we're almost out of dog food."*
 
-## Asking for it later
+## Say it all in one go
 
-You can ask in two ways.
+There's one little trick to it. Say the whole thing in one breath, without stopping in the middle.
 
-**Ask Siri.** First, open the app's **Settings** and turn on **Siri can read my notes**. Then ask:
+If you only say *"Add a note to Passing Thoughts"* and then wait, Siri can get confused. It may ask
+you what the note is and then not hear your answer, or it may put the note in a different app. So
+take a second to think about what you want to say, and then say it all together.
+
+## Getting it back when you need it
+
+Now it's Thursday evening, and you know there was something about the dentist. You have two ways to
+find out.
+
+**You can ask in the app.** Open Passing Thoughts, go to **Ask**, and type your question the way
+you'd say it to a friend: *"When do I need to call the dentist?"* The app finds your note and shows
+it to you.
+
+**Or you can ask Siri.** Siri isn't allowed to look at your notes until you say so. If you're happy
+with that, open **Settings** in the app and turn on **Siri can read my notes**. From then on, you
+can ask:
 
 > *"When do I need to call the dentist, in Passing Thoughts?"*
 
-Siri finds your note and answers from it.
+And Siri tells you: Friday.
 
-**Ask in the app.** Open **Ask** and type your question. The app shows you the notes that answer
-it. Siri doesn't need to read anything, so you can leave the switch off. Ask needs an iPhone with
-Apple Intelligence, and notes in English.
+## Who else can see my notes?
 
-## What about privacy?
+Your notes stay on your iPhone. We can't see them, and we don't want to.
 
-Your notes are kept on your iPhone, and the switch that lets Siri read them is off until you turn it
-on. When it's on, Siri may use Apple's Private Cloud Compute to answer you. Apple says it doesn't
-store your information. You can turn the switch off again at any time.
+If you let Siri read them, Siri sometimes gets help from Apple's own computers to answer you. Apple
+calls this Private Cloud Compute, and says it doesn't keep your information. If you'd rather not,
+leave the switch off. You can still save notes with Siri, and ask your questions in the app.
 
-## If you have an older version of iOS
+## Why not use the Notes app I already have?
 
-On iOS 26, 27.0 and 27.1, say *"Add a thought to Passing Thoughts."* Siri asks *"What's the
-thought?"* and saves your answer. On these versions, say "thought", because "note" goes to Apple's
-Notes app.
+You can, and for many things it's great. But if your Notes app is anything like most people's, it's
+full of recipes, old shopping lists and passwords for a Wi-Fi you no longer use. A small thought
+gets lost in there very quickly.
 
-## Do you need another app for this?
-
-Maybe not. Siri can also save notes in Apple's Notes app, which is already on your iPhone. If that
-works well for you, there's no need to change. Passing Thoughts is for people who want a separate
-place for quick thoughts, with a way to ask about them and reminders of what's still open.
+Passing Thoughts is a place for those small thoughts only. You can ask it a question instead of
+scrolling, and it reminds you of the things you said you'd do and haven't done yet.
 
 <a href="https://apps.apple.com/app/id6793355936"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" height="40"></a>
 
-More: [everything you can say to Siri](/how-to/#use-siri) ·
-[Voice notes that stay on your iPhone](/private-voice-notes/) ·
-[How to ask questions about your own notes](/ask-your-notes/)
+## Before you try it
+
+- The sentences above work on iPhones with **iOS 27.2 or later**. To see which one you have, open
+  your iPhone's **Settings**, then **General**, then **About**.
+- **If yours is older** (iOS 26, 27.0 or 27.1), say *"Add a thought to Passing Thoughts,"* wait for
+  Siri to ask *"What's the thought?"*, and then say it. Use the word "thought" here, because "note"
+  goes to Apple's Notes app.
+- **Asking questions in the app** needs an iPhone that has Apple Intelligence, and notes in English.
+
+Want to know everything you can say? It's all in [our guide to Siri](/how-to/#use-siri).
+
+You may also like: [Voice notes that stay on your iPhone](/private-voice-notes/) ·
+[How to ask your own notes a question](/ask-your-notes/)

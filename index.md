@@ -53,7 +53,7 @@ the app asks if you want to put it aside in **Parked**. It never deletes a note 
 
 - [How to save a thought with Siri and ask for it later](/save-a-thought-with-siri/)
 - [Voice notes that stay on your iPhone](/private-voice-notes/)
-- [How to ask questions about your own notes](/ask-your-notes/)
+- [How to ask your own notes a question](/ask-your-notes/)
 
 [How to use Passing Thoughts](/how-to/) · [Support](/support/) ·
 [Privacy policy](/privacy-policy/)

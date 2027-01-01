@@ -1,62 +1,84 @@
 ---
 title: Voice notes that stay on your iPhone
-description: How to keep voice notes private on iPhone, what to check before you trust an app with them, and how Passing Thoughts turns speech into text without sending it anywhere.
+description: Some voice notes are nobody else's business. Here's how to talk to your iPhone and know that your words stay there, and what to look for in any voice notes app.
 permalink: /private-voice-notes/
 ---
 
 # Voice notes that stay on your iPhone
 
-A voice note can hold almost anything: a worry, a name, something the doctor said. So it's fair to
-ask where it goes after you stop talking.
+Think about the things you'd say in a voice note. What the doctor told you this morning. What you'd
+like to say to your sister and haven't yet. How much you can really spend on the car.
 
-Some apps send your recording to a computer somewhere else to turn it into text. Others do it all
-on your iPhone. Both can work well, but only the second kind keeps your words with you.
+None of it is a big secret. But you wouldn't read it out loud on the bus either. So it's fair to
+wonder: when you talk to an app on your phone, who else is listening?
 
-## What to check in any app
+## Where your words go
 
-- **Where is speech turned into text?** Look for "on your iPhone" or "on-device".
-- **Where does the AI run?** An app can turn speech into text on your iPhone and still send that
-  text away for a summary. Check both.
-- **Do you need an account?** If you do, something about you is probably kept elsewhere.
-- **What does the App Store say?** Every app's page has a section called **App Privacy**, where the
-  developer says what the app collects.
+It depends on the app. Many of them send your voice over the internet to a company's computers,
+which turn it into text and send it back. It usually works well, but it means a copy of what you
+said has been somewhere else.
 
-## How Passing Thoughts does it
+It doesn't have to be that way. Today's iPhones can do this work by themselves, without sending your
+voice to anybody. That's how we made our app, [Passing Thoughts](/).
 
-[Passing Thoughts](/) is our app, so here are the same questions, answered:
+## How it works in Passing Thoughts
 
-- **Speech to text:** on your iPhone.
-- **AI:** on your iPhone, using Apple Intelligence. It writes titles, points out things you still
-  need to do, and finds the notes that answer your questions.
-- **Account:** none. We have no server, so there's nowhere for your notes to be sent.
-- **What we collect:** nothing.
+You tap **Speak** and talk, the way you'd talk to a friend. Your words appear on the screen while
+you speak. When you're done, you tap stop, and your note is saved with a title, so you can
+recognise it later.
 
-Once your words are safely saved as text, the recording is deleted. If you'd rather keep your
-recordings, you can turn that on in Settings.
+All of that happens inside your iPhone. And we kept the rest just as private:
 
-You can also record on an Apple Watch. The recording goes straight to your iPhone, and the Watch
-doesn't keep it.
+- **You don't sign up for anything.** There's no account, no password, and we never ask for your
+  email.
+- **We can't read your notes.** They're never sent to us. We don't even have a place to keep them.
+- **We don't keep an eye on you.** There are no ads, and we don't track what you do in the app.
+- **Your recording is deleted** once your words are safely written down. If you like to keep the
+  sound of your own voice, or someone else's, you can choose that in Settings.
 
-## Two things to know
-
-- **Backups.** If you back up your iPhone to iCloud or a computer, your notes are part of that
-  backup, as with most apps. You control this in your iPhone's settings.
-- **Siri.** Siri can read your notes only if you turn that on. If you do, Siri may use Apple's
-  Private Cloud Compute to answer you. Apple says it doesn't store your information.
-
-The [privacy policy](/privacy-policy/) has all the details.
-
-## When another app would suit you better
-
-Passing Thoughts is made for short, personal thoughts. Another app is probably a better choice if
-you want to record long meetings, or see the same notes on several devices. Keeping notes only on
-your iPhone means they don't appear anywhere else.
-
-It needs iOS 26 or later. The AI features need an iPhone with Apple Intelligence and work on notes
-in English. Recording, turning speech into text and searching work without Apple Intelligence.
+If you have an Apple Watch, you can talk to that too. The recording goes straight to your own
+iPhone, and the Watch doesn't keep a copy.
 
 <a href="https://apps.apple.com/app/id6793355936"><img src="/assets/app-store-badge.svg" alt="Download on the App Store" height="40"></a>
 
-More: [How to use Passing Thoughts](/how-to/) ·
-[How to save a thought with Siri](/save-a-thought-with-siri/) ·
-[How to ask questions about your own notes](/ask-your-notes/)
+## Two things we'd like you to know
+
+We don't want you to find these out later, so here they are.
+
+**Your backups include your notes.** If your iPhone makes a backup to iCloud or to your computer,
+your notes are in it, along with nearly everything else on your phone. That's a good thing on the
+day you lose your phone. You decide about backups in your iPhone's settings.
+
+**Siri can read your notes only if you let it.** This is off until you turn it on. If you do, Siri
+sometimes gets help from Apple's own computers to answer you. Apple says it doesn't keep your
+information.
+
+If you'd like the full story, it's in our [privacy policy](/privacy-policy/). We kept that in plain
+words too.
+
+## Looking at other apps? Ask these questions
+
+Even if you choose a different app, it's worth taking a minute to check:
+
+1. **Does it turn your voice into text on the phone itself?** Look for the words "on your iPhone" or
+   "on-device".
+2. **Does it send your text away afterwards?** Some apps do the first part on your phone, and then
+   send the text somewhere else to make a summary.
+3. **Does it make you create an account?** If it does, something about you is probably being kept
+   somewhere.
+4. **What does it say under "App Privacy"?** Every app has this section on its App Store page.
+   Scroll down a little and you'll find it.
+
+## Is it the right app for you?
+
+Passing Thoughts is made for short, everyday thoughts: the things that cross your mind and are gone
+a minute later. If you need to record two-hour meetings, or want the same notes on your phone, your
+tablet and your computer, another app will serve you better. Ours keeps your notes in one place, on
+your iPhone, and that's on purpose.
+
+You need an iPhone with iOS 26 or later. Talking, writing and searching work on all of those. For
+the clever parts, like the titles it writes and answering your questions, you need an iPhone that
+has Apple Intelligence, and notes in English.
+
+You may also like: [How to save a thought with Siri](/save-a-thought-with-siri/) ·
+[How to ask your own notes a question](/ask-your-notes/)
