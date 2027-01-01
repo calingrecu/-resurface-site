@@ -49,6 +49,12 @@ the app asks if you want to put it aside in **Parked**. It never deletes a note 
 - No account, no server, no analytics, no tracking. The app makes no network connections.
 - Siri reads your notes only if you turn on *"Siri can read my notes"*.
 
+## Good places to start
+
+- [How to save a thought with Siri and ask for it later](/save-a-thought-with-siri/)
+- [Voice notes that stay on your iPhone](/private-voice-notes/)
+- [How to ask questions about your own notes](/ask-your-notes/)
+
 [How to use Passing Thoughts](/how-to/) · [Support](/support/) ·
 [Privacy policy](/privacy-policy/)
 
